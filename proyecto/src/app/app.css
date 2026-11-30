@@ -1,0 +1,58 @@
+main {
+  max-width: 850px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+section {
+  margin: 1.5rem 0;
+}
+form,
+.pedidos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 1rem;
+}
+form {
+  align-items: end;
+}
+label {
+  display: grid;
+  gap: 0.4rem;
+}
+input,
+button {
+  font: arial;
+  padding: 0.6rem;
+}
+input {
+  min-width: 0;
+  border: 1 px solid #777;
+}
+
+button {
+  color: white;
+  background: #204d72;
+  border: 1px solid #204d72;
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+}
+article {
+  padding: 1rem;
+  border: 2px solid #d4dce4;
+  background: white;
+}
+article h3 {
+  margin-top: 0;
+  overflow-wrap: anywhere;
+}
+.alerta {
+  border-color: orange;
+}
+.aviso {
+  color: #8a4200;
+}
+.error {
+  color: #a02020;
+}
